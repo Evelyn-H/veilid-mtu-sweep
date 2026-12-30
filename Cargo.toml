@@ -1,0 +1,13 @@
+[package]
+name = "veilid-mtu-sweep"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+# pinned: this is a repro against the version under test
+veilid-core = "=0.6.0"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "time", "sync"] }
+
+# standalone, not a member of the skirt workspace
+[workspace]
